@@ -1,0 +1,1377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Requip 360 — Textile Spare Parts, Surat</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --ink: #0f0e0c;
+    --cream: #f5f0e8;
+    --saffron: #e8611a;
+    --saffron-light: #f97316;
+    --gold: #c9a84c;
+    --forest: #1a3a2a;
+    --muted: #6b6560;
+    --card-bg: #ffffff;
+    --border: #e2ddd6;
+    --whatsapp: #25D366;
+    --tag-bg: #fef3e2;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    background: var(--cream);
+    color: var(--ink);
+    overflow-x: hidden;
+  }
+
+  /* ── NAV ── */
+  nav {
+    position: sticky; top: 0; z-index: 100;
+    background: var(--forest);
+    padding: 0 5%;
+    display: flex; align-items: center; justify-content: space-between;
+    height: 64px;
+    border-bottom: 2px solid var(--gold);
+  }
+
+  .nav-logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.35rem;
+    color: var(--cream);
+    letter-spacing: -0.5px;
+  }
+
+  .nav-logo span { color: var(--gold); }
+
+  .nav-links {
+    display: flex; gap: 2rem; list-style: none;
+  }
+
+  .nav-links a {
+    color: #c8c0b0; text-decoration: none;
+    font-size: 0.9rem; font-weight: 500;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover { color: var(--gold); }
+
+  .nav-cta {
+    background: var(--whatsapp);
+    color: white; border: none;
+    padding: 0.5rem 1.2rem;
+    border-radius: 6px;
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 600; font-size: 0.9rem;
+    cursor: pointer;
+    display: flex; align-items: center; gap: 0.4rem;
+    transition: opacity 0.2s;
+    text-decoration: none;
+  }
+
+  .nav-cta:hover { opacity: 0.9; }
+
+  /* ── HERO ── */
+  .hero {
+    background: var(--forest);
+    padding: 5rem 5% 4rem;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 3rem;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute; top: -80px; right: -80px;
+    width: 400px; height: 400px;
+    border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,168,76,0.15) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 0.4rem;
+    background: rgba(201,168,76,0.15);
+    border: 1px solid rgba(201,168,76,0.3);
+    color: var(--gold);
+    padding: 0.3rem 0.8rem;
+    border-radius: 20px;
+    font-size: 0.78rem; font-weight: 600;
+    letter-spacing: 0.5px;
+    text-transform: uppercase;
+    margin-bottom: 1.2rem;
+  }
+
+  .hero h1 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: clamp(2rem, 4vw, 3.2rem);
+    line-height: 1.1;
+    color: var(--cream);
+    margin-bottom: 1.2rem;
+  }
+
+  .hero h1 em {
+    font-style: normal;
+    color: var(--saffron-light);
+  }
+
+  .hero p {
+    color: #a09890;
+    font-size: 1.05rem;
+    line-height: 1.7;
+    margin-bottom: 2rem;
+    font-weight: 300;
+  }
+
+  .hero-actions {
+    display: flex; gap: 1rem; flex-wrap: wrap;
+  }
+
+  .btn-primary {
+    background: var(--saffron);
+    color: white; border: none;
+    padding: 0.85rem 1.8rem;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem; font-weight: 600;
+    cursor: pointer;
+    display: flex; align-items: center; gap: 0.5rem;
+    transition: transform 0.15s, box-shadow 0.15s;
+    text-decoration: none;
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(232,97,26,0.35);
+  }
+
+  .btn-ghost {
+    background: transparent;
+    color: var(--cream);
+    border: 1.5px solid rgba(255,255,255,0.25);
+    padding: 0.85rem 1.8rem;
+    border-radius: 8px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 1rem; font-weight: 500;
+    cursor: pointer;
+    transition: border-color 0.2s, color 0.2s;
+    text-decoration: none;
+  }
+
+  .btn-ghost:hover { border-color: var(--gold); color: var(--gold); }
+
+  .hero-stats {
+    display: flex; gap: 2rem; margin-top: 2.5rem;
+  }
+
+  .stat { }
+  .stat-num {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.8rem;
+    color: var(--gold);
+  }
+  .stat-label {
+    font-size: 0.78rem; color: #7a7068;
+    font-weight: 500; letter-spacing: 0.3px;
+    text-transform: uppercase;
+  }
+
+  .hero-visual {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+  }
+
+  .hero-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 1.2rem;
+    transition: background 0.2s;
+  }
+
+  .hero-card:hover { background: rgba(255,255,255,0.1); }
+
+  .hero-card:first-child { grid-column: span 2; }
+
+  .hero-card-icon { font-size: 1.8rem; margin-bottom: 0.5rem; }
+
+  .hero-card h4 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700; font-size: 0.9rem;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+  }
+
+  .hero-card p {
+    font-size: 0.8rem; color: #6b6560; margin: 0;
+    font-weight: 400; line-height: 1.5;
+  }
+
+  /* ── TRUST BAR ── */
+  .trust-bar {
+    background: var(--saffron);
+    padding: 0.8rem 5%;
+    display: flex; align-items: center; gap: 3rem;
+    overflow-x: auto;
+  }
+
+  .trust-item {
+    display: flex; align-items: center; gap: 0.5rem;
+    white-space: nowrap;
+    color: white; font-size: 0.85rem; font-weight: 500;
+  }
+
+  /* ── SECTION HEADERS ── */
+  .section-label {
+    font-size: 0.75rem; font-weight: 700;
+    letter-spacing: 2px; text-transform: uppercase;
+    color: var(--saffron);
+    margin-bottom: 0.5rem;
+  }
+
+  .section-title {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800;
+    font-size: clamp(1.6rem, 3vw, 2.4rem);
+    line-height: 1.2;
+    color: var(--ink);
+    margin-bottom: 0.8rem;
+  }
+
+  .section-sub {
+    color: var(--muted);
+    font-size: 1rem;
+    font-weight: 300;
+    line-height: 1.6;
+  }
+
+  /* ── CATEGORIES ── */
+  .categories {
+    padding: 4rem 5%;
+  }
+
+  .categories-header {
+    margin-bottom: 2.5rem;
+  }
+
+  .cat-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+    gap: 1rem;
+  }
+
+  .cat-card {
+    background: var(--card-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 12px;
+    padding: 1.5rem 1rem;
+    text-align: center;
+    cursor: pointer;
+    transition: border-color 0.2s, transform 0.15s, box-shadow 0.15s;
+    text-decoration: none;
+    color: var(--ink);
+  }
+
+  .cat-card:hover {
+    border-color: var(--saffron);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 24px rgba(232,97,26,0.12);
+  }
+
+  .cat-icon { font-size: 2rem; margin-bottom: 0.6rem; }
+
+  .cat-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700; font-size: 0.9rem;
+    margin-bottom: 0.2rem;
+  }
+
+  .cat-count {
+    font-size: 0.75rem; color: var(--muted);
+  }
+
+  /* ── PRODUCTS ── */
+  .products {
+    padding: 4rem 5%;
+    background: white;
+  }
+
+  .products-header {
+    display: flex; justify-content: space-between; align-items: flex-end;
+    margin-bottom: 2.5rem;
+  }
+
+  .filter-row {
+    display: flex; gap: 0.5rem; flex-wrap: wrap;
+    margin-bottom: 2rem;
+  }
+
+  .filter-btn {
+    padding: 0.4rem 1rem;
+    border-radius: 20px;
+    border: 1.5px solid var(--border);
+    background: white;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 0.85rem; font-weight: 500;
+    cursor: pointer;
+    transition: all 0.15s;
+    color: var(--ink);
+  }
+
+  .filter-btn.active, .filter-btn:hover {
+    background: var(--saffron);
+    border-color: var(--saffron);
+    color: white;
+  }
+
+  .products-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+  }
+
+  .product-card {
+    background: var(--card-bg);
+    border: 1.5px solid var(--border);
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+    cursor: pointer;
+  }
+
+  .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.1);
+  }
+
+  .product-img {
+    width: 100%; height: 180px;
+    background: var(--cream);
+    display: flex; align-items: center; justify-content: center;
+    font-size: 4rem;
+    border-bottom: 1px solid var(--border);
+    position: relative;
+  }
+
+  .badge {
+    position: absolute; top: 10px; left: 10px;
+    padding: 0.2rem 0.6rem;
+    border-radius: 4px;
+    font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 0.5px; text-transform: uppercase;
+  }
+
+  .badge-urgent { background: #fee2e2; color: #dc2626; }
+  .badge-verified { background: #dcfce7; color: #16a34a; }
+  .badge-new { background: #dbeafe; color: #2563eb; }
+
+  .product-body { padding: 1.2rem; }
+
+  .product-cat {
+    font-size: 0.72rem; color: var(--muted);
+    text-transform: uppercase; letter-spacing: 0.5px;
+    font-weight: 600; margin-bottom: 0.3rem;
+  }
+
+  .product-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700; font-size: 1rem;
+    margin-bottom: 0.3rem;
+    color: var(--ink);
+    line-height: 1.3;
+  }
+
+  .product-sku {
+    font-size: 0.75rem; color: var(--muted);
+    margin-bottom: 0.8rem;
+  }
+
+  .product-meta {
+    display: flex; gap: 0.4rem; flex-wrap: wrap;
+    margin-bottom: 0.8rem;
+  }
+
+  .meta-tag {
+    background: var(--tag-bg);
+    color: #92400e;
+    font-size: 0.7rem; font-weight: 600;
+    padding: 0.2rem 0.5rem;
+    border-radius: 4px;
+  }
+
+  .product-footer {
+    display: flex; justify-content: space-between; align-items: center;
+    border-top: 1px solid var(--border);
+    padding-top: 1rem;
+    margin-top: 0.5rem;
+  }
+
+  .price-block { }
+  .price-main {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.2rem;
+    color: var(--ink);
+  }
+  .price-mrp {
+    font-size: 0.75rem; color: var(--muted);
+    text-decoration: line-through;
+  }
+
+  .whatsapp-btn {
+    background: var(--whatsapp);
+    color: white; border: none;
+    padding: 0.5rem 0.9rem;
+    border-radius: 8px;
+    font-size: 0.82rem; font-weight: 600;
+    cursor: pointer;
+    display: flex; align-items: center; gap: 0.3rem;
+    transition: opacity 0.15s;
+    text-decoration: none;
+  }
+
+  .whatsapp-btn:hover { opacity: 0.88; }
+
+  /* ── MODAL ── */
+  .modal-overlay {
+    display: none;
+    position: fixed; inset: 0;
+    background: rgba(0,0,0,0.6);
+    z-index: 1000;
+    align-items: center; justify-content: center;
+    padding: 1rem;
+  }
+
+  .modal-overlay.active { display: flex; }
+
+  .modal {
+    background: white;
+    border-radius: 16px;
+    max-width: 600px; width: 100%;
+    max-height: 90vh; overflow-y: auto;
+  }
+
+  .modal-header {
+    background: var(--forest);
+    padding: 1.5rem;
+    border-radius: 16px 16px 0 0;
+    display: flex; justify-content: space-between; align-items: flex-start;
+  }
+
+  .modal-header h2 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.3rem;
+    color: var(--cream);
+  }
+
+  .modal-close {
+    background: none; border: none;
+    color: #a09890; font-size: 1.4rem;
+    cursor: pointer; line-height: 1;
+    padding: 0;
+  }
+
+  .modal-body { padding: 1.5rem; }
+
+  .modal-icon { font-size: 5rem; text-align: center; margin-bottom: 1rem; }
+
+  .spec-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 0.7rem; margin-bottom: 1.5rem;
+  }
+
+  .spec-item {
+    background: var(--cream);
+    border-radius: 8px;
+    padding: 0.7rem;
+  }
+
+  .spec-key { font-size: 0.72rem; color: var(--muted); font-weight: 600; text-transform: uppercase; letter-spacing: 0.4px; }
+  .spec-val { font-weight: 600; font-size: 0.95rem; margin-top: 0.1rem; }
+
+  .quality-badge {
+    background: #dcfce7;
+    border: 1px solid #86efac;
+    border-radius: 10px;
+    padding: 1rem;
+    margin-bottom: 1.5rem;
+    display: flex; align-items: center; gap: 0.7rem;
+  }
+
+  .quality-badge h4 { font-weight: 700; color: #15803d; font-size: 0.9rem; }
+  .quality-badge p { font-size: 0.8rem; color: #166534; margin-top: 0.2rem; }
+
+  .modal-actions {
+    display: flex; gap: 0.8rem;
+  }
+
+  .modal-actions .whatsapp-btn {
+    flex: 1; justify-content: center;
+    padding: 0.9rem;
+    font-size: 1rem;
+  }
+
+  .call-btn {
+    background: var(--forest);
+    color: white; border: none;
+    padding: 0.9rem 1.2rem;
+    border-radius: 8px;
+    font-size: 0.9rem; font-weight: 600;
+    cursor: pointer;
+    display: flex; align-items: center; gap: 0.4rem;
+    text-decoration: none;
+  }
+
+  /* ── HOW IT WORKS ── */
+  .how-it-works {
+    padding: 4rem 5%;
+    background: var(--cream);
+  }
+
+  .steps-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .step-card {
+    background: white;
+    border-radius: 12px;
+    padding: 1.8rem 1.5rem;
+    position: relative;
+    border: 1.5px solid var(--border);
+  }
+
+  .step-num {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 3rem;
+    color: var(--border);
+    line-height: 1;
+    margin-bottom: 0.5rem;
+  }
+
+  .step-icon { font-size: 1.8rem; margin-bottom: 0.7rem; }
+
+  .step-card h4 {
+    font-family: 'Syne', sans-serif;
+    font-weight: 700; font-size: 1rem;
+    margin-bottom: 0.4rem;
+  }
+
+  .step-card p { font-size: 0.88rem; color: var(--muted); line-height: 1.5; }
+
+  /* ── TRUST SECTION ── */
+  .trust-section {
+    padding: 4rem 5%;
+    background: var(--forest);
+    color: var(--cream);
+  }
+
+  .trust-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .trust-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.1);
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-align: center;
+  }
+
+  .trust-card .icon { font-size: 2rem; margin-bottom: 0.8rem; }
+  .trust-card h4 { font-family: 'Syne', sans-serif; font-weight: 700; color: var(--gold); margin-bottom: 0.4rem; }
+  .trust-card p { font-size: 0.85rem; color: #a09890; line-height: 1.5; }
+
+  /* ── BUNDLES ── */
+  .bundles {
+    padding: 4rem 5%;
+    background: var(--forest);
+  }
+
+  .bundles .section-label { color: var(--gold); }
+  .bundles .section-title { color: var(--cream); }
+  .bundles .section-sub   { color: #a09890; }
+
+  .bundles-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 1.5rem;
+    margin-top: 2.5rem;
+  }
+
+  .bundle-card {
+    background: rgba(255,255,255,0.06);
+    border: 1.5px solid rgba(255,255,255,0.12);
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .bundle-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 16px 40px rgba(0,0,0,0.3);
+  }
+
+  .bundle-header {
+    padding: 1.4rem 1.4rem 1rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .bundle-scenario {
+    font-size: 0.7rem; font-weight: 700;
+    letter-spacing: 1.5px; text-transform: uppercase;
+    color: var(--gold);
+    margin-bottom: 0.4rem;
+  }
+
+  .bundle-name {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.05rem;
+    color: var(--cream);
+    margin-bottom: 0.3rem;
+    line-height: 1.3;
+  }
+
+  .bundle-tagline {
+    font-size: 0.8rem; color: #7a7068;
+    font-weight: 400; line-height: 1.5;
+  }
+
+  .bundle-items {
+    padding: 1rem 1.4rem;
+    border-bottom: 1px solid rgba(255,255,255,0.08);
+  }
+
+  .bundle-items-label {
+    font-size: 0.7rem; font-weight: 700;
+    text-transform: uppercase; letter-spacing: 0.8px;
+    color: #6b6560; margin-bottom: 0.6rem;
+  }
+
+  .bundle-item-row {
+    display: flex; justify-content: space-between;
+    align-items: center;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid rgba(255,255,255,0.04);
+  }
+
+  .bundle-item-row:last-child { border-bottom: none; }
+
+  .bundle-item-name {
+    font-size: 0.82rem; color: #c8c0b0;
+    font-weight: 400;
+  }
+
+  .bundle-item-price {
+    font-size: 0.8rem; color: #6b6560;
+    text-decoration: line-through;
+  }
+
+  .bundle-footer {
+    padding: 1.2rem 1.4rem;
+    display: flex; align-items: center; justify-content: space-between;
+    gap: 1rem;
+  }
+
+  .bundle-pricing { }
+
+  .bundle-original {
+    font-size: 0.78rem; color: #6b6560;
+    text-decoration: line-through;
+  }
+
+  .bundle-price {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.4rem;
+    color: var(--cream);
+  }
+
+  .bundle-saving {
+    display: inline-block;
+    background: rgba(37,211,102,0.15);
+    color: #4ade80;
+    font-size: 0.7rem; font-weight: 700;
+    padding: 0.15rem 0.5rem;
+    border-radius: 4px;
+    margin-top: 0.15rem;
+  }
+
+  .bundle-icon {
+    font-size: 2.5rem;
+    padding: 0.8rem 1.4rem 0;
+  }
+
+  /* ── FLOATING WA ── */
+  .float-wa {
+    position: fixed; bottom: 1.5rem; right: 1.5rem;
+    background: var(--whatsapp);
+    color: white;
+    width: 56px; height: 56px;
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 1.6rem;
+    text-decoration: none;
+    box-shadow: 0 4px 20px rgba(37,211,102,0.4);
+    z-index: 90;
+    transition: transform 0.2s;
+  }
+
+  .float-wa:hover { transform: scale(1.1); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: #080807;
+    color: #6b6560;
+    padding: 2.5rem 5%;
+    display: flex; justify-content: space-between; align-items: center;
+    flex-wrap: wrap; gap: 1rem;
+  }
+
+  footer .logo {
+    font-family: 'Syne', sans-serif;
+    font-weight: 800; font-size: 1.1rem;
+    color: var(--cream);
+  }
+
+  footer .logo span { color: var(--gold); }
+  footer p { font-size: 0.82rem; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 768px) {
+    .hero { grid-template-columns: 1fr; }
+    .hero-visual { display: none; }
+    nav .nav-links { display: none; }
+    .products-header { flex-direction: column; align-items: flex-start; gap: 1rem; }
+    .hero-stats { gap: 1.2rem; }
+  }
+
+  /* ── ANIMATIONS ── */
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(20px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  .hero h1, .hero p, .hero-actions { animation: fadeUp 0.6s ease both; }
+  .hero p { animation-delay: 0.1s; }
+  .hero-actions { animation-delay: 0.2s; }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="nav-logo">Requip <span>360°</span></div>
+  <ul class="nav-links">
+    <li><a href="#categories">Categories</a></li>
+    <li><a href="#products">Parts</a></li>
+    <li><a href="#bundles">Bundles</a></li>
+    <li><a href="#how">How it Works</a></li>
+    <li><a href="#trust">Why Us</a></li>
+  </ul>
+  <a class="nav-cta" href="https://wa.me/919955676296?text=Hi%2C+I+need+spare+parts+for+my+weaving+machine" target="_blank">
+    💬 WhatsApp Us
+  </a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="hero-badge">🏭 Surat Textile Cluster · Verified Parts</div>
+    <h1>Machine Down?<br>Get Parts <em>Today.</em></h1>
+    <p>Requip 360 delivers genuine, quality-verified spare parts for weaving & embroidery machines across Surat's textile clusters. No middlemen. No quality surprises.</p>
+    <div class="hero-actions">
+      <a class="btn-primary" href="https://wa.me/919955676296?text=Hi%2C+I+need+spare+parts+urgently" target="_blank">
+        💬 Order on WhatsApp
+      </a>
+      <a class="btn-ghost" href="#products">Browse Parts →</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat">
+        <div class="stat-num">500+</div>
+        <div class="stat-label">SKUs In Stock</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">4hr</div>
+        <div class="stat-label">Delivery in Surat</div>
+      </div>
+      <div class="stat">
+        <div class="stat-num">100%</div>
+        <div class="stat-label">Quality Verified</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual">
+    <div class="hero-card">
+      <div class="hero-card-icon">⚡</div>
+      <h4>Urgent? Call First.</h4>
+      <p>Machine breakdown = lost production. WhatsApp or call us — we'll confirm stock in minutes and dispatch same day.</p>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-icon">✅</div>
+      <h4>Verified Quality</h4>
+      <p>Every part tagged with source & grade. OEM vs compatible — clearly labeled.</p>
+    </div>
+    <div class="hero-card">
+      <div class="hero-card-icon">🚚</div>
+      <h4>4-hr Delivery</h4>
+      <p>Surat clusters: Ring Road, Udhna, Katargam, Pandesara covered.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<div class="trust-bar">
+  <div class="trust-item">✅ OEM & Compatible Parts</div>
+  <div class="trust-item">📦 Same-Day Dispatch</div>
+  <div class="trust-item">🔁 Easy Returns</div>
+  <div class="trust-item">🧾 GST Invoice</div>
+  <div class="trust-item">📞 Expert Support on Call</div>
+  <div class="trust-item">🏭 Trusted by 200+ Factories</div>
+</div>
+
+<!-- CATEGORIES -->
+<section class="categories" id="categories">
+  <div class="categories-header">
+    <div class="section-label">Browse by Machine Type</div>
+    <div class="section-title">Shop by Category</div>
+    <div class="section-sub">Weaving, embroidery, and finishing machine parts — all under one roof.</div>
+  </div>
+  <div class="cat-grid">
+    <a class="cat-card" href="#products" onclick="filterProducts('Loom')">
+      <div class="cat-icon">🧵</div>
+      <div class="cat-name">Loom Parts</div>
+      <div class="cat-count">180+ SKUs</div>
+    </a>
+    <a class="cat-card" href="#products" onclick="filterProducts('Embroidery')">
+      <div class="cat-icon">🪡</div>
+      <div class="cat-name">Embroidery Parts</div>
+      <div class="cat-count">120+ SKUs</div>
+    </a>
+    <a class="cat-card" href="#products" onclick="filterProducts('Motor')">
+      <div class="cat-icon">⚙️</div>
+      <div class="cat-name">Motors & Drives</div>
+      <div class="cat-count">60+ SKUs</div>
+    </a>
+    <a class="cat-card" href="#products" onclick="filterProducts('Needle')">
+      <div class="cat-icon">🪢</div>
+      <div class="cat-name">Needles & Hooks</div>
+      <div class="cat-count">200+ SKUs</div>
+    </a>
+    <a class="cat-card" href="#products" onclick="filterProducts('Sensor')">
+      <div class="cat-icon">🔌</div>
+      <div class="cat-name">Sensors & Controls</div>
+      <div class="cat-count">45+ SKUs</div>
+    </a>
+    <a class="cat-card" href="#products" onclick="filterProducts('')">
+      <div class="cat-icon">🔩</div>
+      <div class="cat-name">Mechanical Parts</div>
+      <div class="cat-count">90+ SKUs</div>
+    </a>
+  </div>
+</section>
+
+<!-- PRODUCTS -->
+<section class="products" id="products">
+  <div class="products-header">
+    <div>
+      <div class="section-label">Inventory</div>
+      <div class="section-title">Fast-Moving Parts</div>
+    </div>
+  </div>
+  <div class="filter-row">
+    <button class="filter-btn active" onclick="filterProducts('')">All Parts</button>
+    <button class="filter-btn" onclick="filterProducts('Loom')">Loom</button>
+    <button class="filter-btn" onclick="filterProducts('Embroidery')">Embroidery</button>
+    <button class="filter-btn" onclick="filterProducts('Motor')">Motors</button>
+    <button class="filter-btn" onclick="filterProducts('Needle')">Needles</button>
+    <button class="filter-btn" onclick="filterProducts('Sensor')">Controls</button>
+  </div>
+  <div class="products-grid" id="productsGrid"></div>
+</section>
+
+<!-- BUNDLES -->
+<section class="bundles" id="bundles">
+  <div class="section-label">Save More · Buy Smart</div>
+  <div class="section-title">Bundle Deals</div>
+  <div class="section-sub">Pre-packaged kits built around real breakdown scenarios. Buy together, save more than buying individually.</div>
+  <div class="bundles-grid" id="bundlesGrid"></div>
+</section>
+
+<!-- HOW IT WORKS -->
+  <div class="section-label">Process</div>
+  <div class="section-title">How a Factory Buys from Requip 360</div>
+  <div class="section-sub">Designed for the real world — urgency, trust, and zero friction.</div>
+  <div class="steps-grid">
+    <div class="step-card">
+      <div class="step-num">01</div>
+      <div class="step-icon">🔍</div>
+      <h4>Find Your Part</h4>
+      <p>Browse by machine type, brand, or just WhatsApp us the broken part's name or photo. We'll identify it.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">02</div>
+      <div class="step-icon">💬</div>
+      <h4>Confirm on WhatsApp</h4>
+      <p>Our team confirms stock availability, quality grade (OEM/compatible), and price in under 10 minutes.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">03</div>
+      <div class="step-icon">💳</div>
+      <h4>Pay Your Way</h4>
+      <p>UPI, NEFT, or credit on account for regular buyers. GST invoice issued immediately.</p>
+    </div>
+    <div class="step-card">
+      <div class="step-num">04</div>
+      <div class="step-icon">🚚</div>
+      <h4>Same-Day Delivery</h4>
+      <p>In-stock parts delivered within 4 hours across Surat clusters. Out-of-stock sourced in 24–48 hrs.</p>
+    </div>
+  </div>
+</section>
+
+<!-- TRUST SECTION -->
+<section class="trust-section" id="trust">
+  <div class="section-label" style="color: var(--gold)">Why Requip 360</div>
+  <div class="section-title" style="color: var(--cream)">Built for Textile MSMEs.<br>Not for Middlemen.</div>
+  <div class="trust-grid">
+    <div class="trust-card">
+      <div class="icon">🏷️</div>
+      <h4>Quality Transparency</h4>
+      <p>Every part clearly labeled — OEM original, OEM compatible, or aftermarket. No surprises, no cheating.</p>
+    </div>
+    <div class="trust-card">
+      <div class="icon">📋</div>
+      <h4>Sourcing Visibility</h4>
+      <p>Know where your part came from. Distributor name, batch number, and warranty visible on every product page.</p>
+    </div>
+    <div class="trust-card">
+      <div class="icon">🤝</div>
+      <h4>Account-Based Buying</h4>
+      <p>Regular factories get credit accounts, monthly statements, and a dedicated relationship manager.</p>
+    </div>
+    <div class="trust-card">
+      <div class="icon">⚡</div>
+      <h4>Emergency Response</h4>
+      <p>Machine down? We have a dedicated urgent-order line. Average response time: under 8 minutes.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div>
+    <div class="logo">Requip <span>360°</span></div>
+    <p style="margin-top:0.4rem">Spare Parts for Surat's Textile Machines · Part of the Requip Platform</p>
+  </div>
+  <div style="text-align:right">
+    <p>📞 +91 99999 99999</p>
+    <p style="margin-top:0.3rem">💬 WhatsApp: +91 99999 99999</p>
+    <p style="margin-top:0.3rem; font-size:0.78rem">Surat, Gujarat · GST Registered</p>
+  </div>
+</footer>
+
+<!-- FLOATING WHATSAPP -->
+<a class="float-wa" href="https://wa.me/919955676296?text=Hi%2C+I+need+a+spare+part+for+my+textile+machine" target="_blank" title="Chat on WhatsApp">💬</a>
+
+<!-- MODAL -->
+<div class="modal-overlay" id="modalOverlay" onclick="closeModal(event)">
+  <div class="modal" id="productModal">
+    <div class="modal-header">
+      <div>
+        <h2 id="modalTitle">Product Name</h2>
+        <div style="color:#a09890;font-size:0.82rem;margin-top:0.2rem" id="modalSku">SKU</div>
+      </div>
+      <button class="modal-close" onclick="closeModalDirect()">✕</button>
+    </div>
+    <div class="modal-body">
+      <div class="modal-icon" id="modalIcon">🔩</div>
+      <div class="quality-badge">
+        <div style="font-size:1.5rem">✅</div>
+        <div>
+          <h4>Requip Verified Part</h4>
+          <p id="modalQuality">Quality details here</p>
+        </div>
+      </div>
+      <div class="spec-grid" id="modalSpecs"></div>
+      <div style="margin-bottom:1.2rem">
+        <div style="font-family:'Syne',sans-serif;font-weight:800;font-size:1.6rem" id="modalPrice">₹0</div>
+        <div style="font-size:0.8rem;color:var(--muted)" id="modalMoq">Min. Order: 1 unit</div>
+      </div>
+      <div class="modal-actions">
+        <a class="whatsapp-btn" id="modalWa" href="#" target="_blank">💬 Order on WhatsApp</a>
+        <a class="call-btn" href="tel:+919955676296">📞 Call</a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script>
+const products = [
+  {
+    id: 1,
+    name: "Rapier Loom Picking Stick",
+    sku: "RQ-RL-PS-001",
+    category: "Loom",
+    icon: "🧵",
+    badge: "urgent",
+    badgeText: "High Demand",
+    price: 1200,
+    mrp: 1600,
+    moq: "1 unit",
+    tags: ["Sulzer Compatible", "Nylon Grade A"],
+    quality: "OEM Compatible — sourced from certified Ahmedabad distributor. Batch: AH-2024-11. 6-month warranty.",
+    specs: [
+      { k: "Machine Type", v: "Rapier Loom" },
+      { k: "Material", v: "Nylon Grade A" },
+      { k: "Compatibility", v: "Sulzer, Picanol" },
+      { k: "Warranty", v: "6 Months" },
+      { k: "Lead Time", v: "In Stock" },
+      { k: "Quality", v: "OEM Compatible" }
+    ]
+  },
+  {
+    id: 2,
+    name: "Embroidery Machine Needle (Pack of 100)",
+    sku: "RQ-EM-NL-100",
+    category: "Needle",
+    icon: "🪡",
+    badge: "verified",
+    badgeText: "OEM Verified",
+    price: 850,
+    mrp: 1100,
+    moq: "1 pack (100 pcs)",
+    tags: ["Tajima Fit", "OEM Grade"],
+    quality: "Genuine OEM needles for Tajima & similar multi-head machines. Source: Schmetz India distributor.",
+    specs: [
+      { k: "Machine Type", v: "Multi-head Embroidery" },
+      { k: "Brand Fit", v: "Tajima, Happy, ZSK" },
+      { k: "Needle Size", v: "75/11 & 80/12" },
+      { k: "Pack Size", v: "100 pieces" },
+      { k: "Lead Time", v: "In Stock" },
+      { k: "Quality", v: "OEM Original" }
+    ]
+  },
+  {
+    id: 3,
+    name: "Loom Motor Drive Belt (V-Type)",
+    sku: "RQ-RL-DB-V01",
+    category: "Loom",
+    icon: "⚙️",
+    badge: "urgent",
+    badgeText: "Fast Moving",
+    price: 480,
+    mrp: 650,
+    moq: "2 units",
+    tags: ["Universal Fit", "Heat Resistant"],
+    quality: "OEM Compatible belt — rubber compound rated for continuous 8-hr operation. Sourced from Gates India.",
+    specs: [
+      { k: "Type", v: "V-Belt / A-Series" },
+      { k: "Length", v: "38 inches" },
+      { k: "Material", v: "Neoprene Rubber" },
+      { k: "Compatibility", v: "Most Power Looms" },
+      { k: "Lead Time", v: "In Stock" },
+      { k: "Quality", v: "OEM Compatible" }
+    ]
+  },
+  {
+    id: 4,
+    name: "Weaving Shuttle (Wooden, Set of 5)",
+    sku: "RQ-RL-SH-W05",
+    category: "Loom",
+    icon: "🧶",
+    badge: null,
+    price: 2200,
+    mrp: 2800,
+    moq: "1 set (5 pcs)",
+    tags: ["Teakwood", "Polished Finish"],
+    quality: "Premium teakwood shuttles, machine-finished for consistent weft insertion. Surat cluster standard size.",
+    specs: [
+      { k: "Material", v: "Seasoned Teak" },
+      { k: "Length", v: "13 inch" },
+      { k: "Set Size", v: "5 pieces" },
+      { k: "Finish", v: "Polished" },
+      { k: "Lead Time", v: "In Stock" },
+      { k: "Quality", v: "Premium Grade" }
+    ]
+  },
+  {
+    id: 5,
+    name: "Servo Motor 400W (Loom Drive)",
+    sku: "RQ-MT-SV-400",
+    category: "Motor",
+    icon: "🔌",
+    badge: "new",
+    badgeText: "New Arrival",
+    price: 8500,
+    mrp: 11000,
+    moq: "1 unit",
+    tags: ["400W", "3-Phase", "IP55"],
+    quality: "Certified servo motor from authorized Siemens distributor. Complete with warranty card and installation guide.",
+    specs: [
+      { k: "Power", v: "400W" },
+      { k: "Supply", v: "3-Phase 415V" },
+      { k: "Protection", v: "IP55 Rated" },
+      { k: "Brand", v: "Siemens Compatible" },
+      { k: "Lead Time", v: "2–3 Days" },
+      { k: "Warranty", v: "12 Months" }
+    ]
+  },
+  {
+    id: 6,
+    name: "Thread Break Sensor (Electronic)",
+    sku: "RQ-SN-TB-E01",
+    category: "Sensor",
+    icon: "🔍",
+    badge: "verified",
+    badgeText: "OEM Verified",
+    price: 1800,
+    mrp: 2400,
+    moq: "1 unit",
+    tags: ["Universal", "24V DC"],
+    quality: "Electronic thread break sensor compatible with major loom brands. CE certified. Sourced from Rexnord India.",
+    specs: [
+      { k: "Type", v: "Optical + Mechanical" },
+      { k: "Voltage", v: "24V DC" },
+      { k: "Output", v: "NPN Signal" },
+      { k: "Compatibility", v: "Sulzer, Dornier" },
+      { k: "Lead Time", v: "In Stock" },
+      { k: "Warranty", v: "6 Months" }
+    ]
+  },
+  {
+    id: 7,
+    name: "Embroidery Bobbin (Pack of 144)",
+    sku: "RQ-EM-BB-144",
+    category: "Embroidery",
+    icon: "🪢",
+    badge: "urgent",
+    badgeText: "High Demand",
+    price: 420,
+    mrp: 560,
+    moq: "1 box (144 pcs)",
+    tags: ["Tajima Size", "Pre-wound"],
+    quality: "Standard pre-wound bobbins for multi-head embroidery machines. Consistent tension for clean underside stitching.",
+    specs: [
+      { k: "Size", v: "Style L (Tajima)" },
+      { k: "Type", v: "Pre-wound" },
+      { k: "Thread", v: "60-weight polyester" },
+      { k: "Pack Size", v: "144 pieces" },
+      { k: "Lead Time", v: "In Stock" },
+      { k: "Quality", v: "Factory Grade" }
+    ]
+  },
+  {
+    id: 8,
+    name: "Rapier Tape (Fibre Glass, 3m)",
+    sku: "RQ-RL-RT-3M",
+    category: "Loom",
+    icon: "📏",
+    badge: "verified",
+    badgeText: "OEM Verified",
+    price: 3600,
+    mrp: 4500,
+    moq: "1 piece",
+    tags: ["Picanol Fit", "Fibre Glass"],
+    quality: "Fibre glass rapier tape for Picanol and compatible rapier looms. OEM spec verified — reduces weft rejection rate.",
+    specs: [
+      { k: "Material", v: "Fibre Glass" },
+      { k: "Length", v: "3 meters" },
+      { k: "Width", v: "18mm" },
+      { k: "Compatibility", v: "Picanol GTM/GTMAX" },
+      { k: "Lead Time", v: "3–5 Days" },
+      { k: "Warranty", v: "3 Months" }
+    ]
+  }
+];
+
+let activeFilter = '';
+
+function renderProducts(filter) {
+  const grid = document.getElementById('productsGrid');
+  const filtered = filter ? products.filter(p => p.category === filter) : products;
+  grid.innerHTML = filtered.map(p => `
+    <div class="product-card" onclick="openModal(${p.id})">
+      <div class="product-img">
+        ${p.badge ? `<div class="badge badge-${p.badge}">${p.badgeText}</div>` : ''}
+        ${p.icon}
+      </div>
+      <div class="product-body">
+        <div class="product-cat">${p.category}</div>
+        <div class="product-name">${p.name}</div>
+        <div class="product-sku">SKU: ${p.sku}</div>
+        <div class="product-meta">
+          ${p.tags.map(t => `<span class="meta-tag">${t}</span>`).join('')}
+        </div>
+        <div class="product-footer">
+          <div class="price-block">
+            <div class="price-main">₹${p.price.toLocaleString('en-IN')}</div>
+            <div class="price-mrp">MRP ₹${p.mrp.toLocaleString('en-IN')}</div>
+          </div>
+          <a class="whatsapp-btn" href="https://wa.me/919955676296?text=Hi%2C+I+want+to+order+${encodeURIComponent(p.name)}+(SKU:+${p.sku})" target="_blank" onclick="event.stopPropagation()">
+            💬 Order
+          </a>
+        </div>
+      </div>
+    </div>
+  `).join('');
+}
+
+function filterProducts(cat) {
+  activeFilter = cat;
+  document.querySelectorAll('.filter-btn').forEach(b => b.classList.remove('active'));
+  event && event.target && event.target.classList && event.target.classList.add('active');
+  renderProducts(cat);
+  document.getElementById('products').scrollIntoView({ behavior: 'smooth' });
+}
+
+function openModal(id) {
+  const p = products.find(x => x.id === id);
+  if (!p) return;
+  document.getElementById('modalTitle').textContent = p.name;
+  document.getElementById('modalSku').textContent = 'SKU: ' + p.sku;
+  document.getElementById('modalIcon').textContent = p.icon;
+  document.getElementById('modalQuality').textContent = p.quality;
+  document.getElementById('modalPrice').textContent = '₹' + p.price.toLocaleString('en-IN');
+  document.getElementById('modalMoq').textContent = 'Min. Order: ' + p.moq;
+  document.getElementById('modalWa').href = `https://wa.me/919955676296?text=Hi%2C+I+want+to+order+${encodeURIComponent(p.name)}+(SKU:+${p.sku}).+Please+confirm+availability.`;
+  document.getElementById('modalSpecs').innerHTML = p.specs.map(s => `
+    <div class="spec-item">
+      <div class="spec-key">${s.k}</div>
+      <div class="spec-val">${s.v}</div>
+    </div>
+  `).join('');
+  document.getElementById('modalOverlay').classList.add('active');
+}
+
+function closeModal(e) {
+  if (e.target === document.getElementById('modalOverlay')) {
+    document.getElementById('modalOverlay').classList.remove('active');
+  }
+}
+
+function closeModalDirect() {
+  document.getElementById('modalOverlay').classList.remove('active');
+}
+
+const bundles = [
+  {
+    id: 'B1',
+    icon: '⚡',
+    scenario: 'Emergency Breakdown',
+    name: 'Emergency Loom Kit',
+    tagline: 'Machine down? These are the 2 most common culprits. Keep one kit on the shelf — next breakdown costs you nothing.',
+    items: [
+      { name: 'Rapier Loom Picking Stick × 1', price: 1200 },
+      { name: 'Loom Motor Drive Belt (V-Type) × 1', price: 480 },
+    ],
+    originalPrice: 1680,
+    bundlePrice: 1580,
+    saving: 100,
+    savingPct: 6,
+    waText: 'Hi%2C+I+want+to+order+the+Emergency+Loom+Kit+(Bundle+B1:+Picking+Stick+%2B+V-Belt).+Please+confirm+availability.'
+  },
+  {
+    id: 'B2',
+    icon: '🪡',
+    scenario: 'Monthly Embroidery Restock',
+    name: 'Monthly Embroidery Pack',
+    tagline: 'Everything an embroidery unit burns through every 3–4 weeks. Auto-restock and never run out mid-run.',
+    items: [
+      { name: 'Embroidery Needle × 100 (1 pack)', price: 850 },
+      { name: 'Embroidery Bobbin × 144 (1 box)', price: 420 },
+    ],
+    originalPrice: 1270,
+    bundlePrice: 1100,
+    saving: 170,
+    savingPct: 13,
+    waText: 'Hi%2C+I+want+to+order+the+Monthly+Embroidery+Pack+(Bundle+B2:+Needles+%2B+Bobbins).+Please+confirm+availability.'
+  },
+  {
+    id: 'B3',
+    icon: '🧵',
+    scenario: 'New Account Starter',
+    name: 'Loom Starter Stock Kit',
+    tagline: 'First order with Requip? Get stocked on the 3 highest-failure loom parts from day one. No more emergency runs.',
+    items: [
+      { name: 'Weaving Shuttle × 5', price: 2200 },
+      { name: 'Rapier Loom Picking Stick × 2', price: 2400 },
+      { name: 'Loom Motor Drive Belt × 2', price: 960 },
+    ],
+    originalPrice: 5560,
+    bundlePrice: 5100,
+    saving: 460,
+    savingPct: 8,
+    waText: 'Hi%2C+I+want+to+order+the+Loom+Starter+Stock+Kit+(Bundle+B3:+Shuttles+%2B+Picking+Sticks+%2B+Belts).+Please+confirm+availability.'
+  },
+  {
+    id: 'B4',
+    icon: '🔌',
+    scenario: 'Motor Burnout',
+    name: 'Motor Replacement Kit',
+    tagline: 'Every motor replacement needs a belt check. Bundled so your mechanic has everything in one delivery.',
+    items: [
+      { name: 'Servo Motor 400W × 1', price: 8500 },
+      { name: 'Loom Motor Drive Belt × 1', price: 480 },
+    ],
+    originalPrice: 8980,
+    bundlePrice: 8500,
+    saving: 480,
+    savingPct: 5,
+    waText: 'Hi%2C+I+want+to+order+the+Motor+Replacement+Kit+(Bundle+B4:+Servo+Motor+%2B+V-Belt).+Please+confirm+availability.'
+  },
+];
+
+function renderBundles() {
+  const grid = document.getElementById('bundlesGrid');
+  grid.innerHTML = bundles.map(b => `
+    <div class="bundle-card">
+      <div class="bundle-icon">${b.icon}</div>
+      <div class="bundle-header">
+        <div class="bundle-scenario">📦 ${b.scenario}</div>
+        <div class="bundle-name">${b.name}</div>
+        <div class="bundle-tagline">${b.tagline}</div>
+      </div>
+      <div class="bundle-items">
+        <div class="bundle-items-label">What's included</div>
+        ${b.items.map(item => `
+          <div class="bundle-item-row">
+            <span class="bundle-item-name">✓ ${item.name}</span>
+            <span class="bundle-item-price">₹${item.price.toLocaleString('en-IN')}</span>
+          </div>
+        `).join('')}
+      </div>
+      <div class="bundle-footer">
+        <div class="bundle-pricing">
+          <div class="bundle-original">If bought separately: ₹${b.originalPrice.toLocaleString('en-IN')}</div>
+          <div class="bundle-price">₹${b.bundlePrice.toLocaleString('en-IN')}</div>
+          <div class="bundle-saving">You save ₹${b.saving} (${b.savingPct}% off)</div>
+        </div>
+        <a class="whatsapp-btn" href="https://wa.me/919955676296?text=${b.waText}" target="_blank">
+          💬 Order
+        </a>
+      </div>
+    </div>
+  `).join('');
+}
+
+// Init
+renderProducts('');
+renderBundles();
+</script>
+</body>
+</html>
